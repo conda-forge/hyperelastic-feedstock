@@ -1,5 +1,5 @@
 context:
-  version: "0.10.2"
+  version: "0.11.1"
 
 package:
   name: hyperelastic
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/h/hyperelastic/hyperelastic-${{ version }}.tar.gz
-  sha256: 5c2a847968a33bb9ac6e10eefc1d55d76868973c7b2738017a6c060ee4601e09
+  sha256: bdf97f6a4979ce54d8726e1fa0f0884eb5be8b45df7f310501d2ae2826e913fd
 
 build:
   noarch: python
