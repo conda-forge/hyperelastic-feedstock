@@ -18,7 +18,7 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - setuptools >=61
+    - setuptools >=77.0.3
   run:
     - python >=${{ python_min }}
     - numpy
